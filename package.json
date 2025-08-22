@@ -36,4 +36,12 @@
   ],
   "author": "CRM Developer",
   "license": "MIT"
+
+}
+{
+  "homepage": "https://digitalkreatif-id.github.io/crm-simple-demo",
+  "scripts": {
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d build"
+  }
 }
